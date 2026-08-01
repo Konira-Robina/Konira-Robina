@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi there, I'm Konira Robina 
 
-<!--
-**Konira-Robina/Konira-Robina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!
 
-Here are some ideas to get you started:
+I'm a Software Engineering student passionate about building practical software solutions and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently learning Python, Django, APIs, and AI
+- Interested in Software Engineering and Artificial Intelligence
+- Building real-world projects to strengthen my skills
+- Always eager to learn and collaborate
+
+## 🛠️ Technologies & Tools
+
+- Python
+- Django
+- HTML
+- CSS
+- Bootstrap
+- SQL
+- Git
+- GitHub
+- WordPress
+
+## 🚀 Featured Projects
+
+- 🏪 NYONDO Hardware Management System
+- ♟️ Chess Capture Analyzer
+- 🤖 AI Reporter
+
+## 🎯 Goals
+
+- Become a skilled Software Engineer
+- Build AI-powered applications
+- Contribute to open-source projects
+- Keep learning and improving every day
+
+## Connect With Me
+
+- LinkedIn: *www.linkedin.com/in/konira-robina*
+- Email: *konirarobinam@gmail.com*
